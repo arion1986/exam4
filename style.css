@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+.dv1{
+    padding: 20px;
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
+.dv2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.dv3{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.dv3 i{
+    border: 1px solid #5B45FF;
+    color: #5B45FF;
+    padding: 10px;
+    border-radius: 12px;
+}
+.dv4{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.dv5{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #2DBC7C;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 50px;
+    border-top-left-radius: 20px;
+}
+.dv6{
+    color: grey;
+    font-size: 12px;
+}
+.dv9{
+    display: none;
+}
+.df1{
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+    color: gray;
+    padding: 10px 0px 20px 0px;
+}
+.df2{
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    align-items: center;
+    
+}
+.df3{
+    font-size: 40px;
+}
+.df4{
+    display: flex;
+    align-items: center;
+   
+    width: fit-content;
+   
+    
+}
+.df5{
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    background-color: #E8E5FB;
+     border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 20px 40px ;
+}
+.df6{
+    border: none;
+    background-color: #5B45FF;
+    color: white;
+    padding: 20px 30px;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 10px;
+    position: relative;
+    right: 40px;
+}
+.df7{
+    background-color:aliceblue;
+}
+
+@media (max-width:500px) {
+
+    .dv3{
+        display: none;
+    }
+    .df8{
+    text-align: center;
+    width: 95%;
+    padding: 0px 10px;
+}
+.df3{
+    font-size: 30px;
+}
+.df2{
+    flex-direction: column;
+    width: 100%;
+}
+.df4{
+    flex-direction: column;
+    width: 100%;
+}
+.df5{
+    padding: 20px 90px;
+    margin-bottom: 10px;
+}
+.df6{
+    padding: 20px 95px;
+    position: relative;
+    left:10px;
+    margin-bottom: 20px;
+}
+.df9{
+    width: 100%;
+}
+    .df1{
+        display: none;
+    }
+   .dv7{
+    display: none;
+   }
+   .dv8{
+    display: none;
+   }
+   .dv9{
+    display: inline;
+   }
+   .dv10{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   }
+   .dv5{
+    border-top-left-radius: 40px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 10px;
+   }
+}
