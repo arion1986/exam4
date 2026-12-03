@@ -293,6 +293,14 @@
     margin: auto;
     justify-content: space-between;
 }
+.dl7{
+    background-color: #FFCF3C;
+    color: black;
+}
+.dl8{
+    background-color: #EF584E;
+    color: white;
+}
 @media (max-width:500px) {
 
     .dv3{
@@ -330,6 +338,7 @@
         margin: auto;
         row-gap: 20px;
     }
+   
     .ds1{
         width: 95%;
         margin: auto;
