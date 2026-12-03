@@ -101,11 +101,87 @@
 .df7{
     background-color:aliceblue;
 }
+.dg1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 250px;
+    justify-content: center;
+    border: 2px solid rgb(240,240,240);
+    padding: 25px 10px;
+    border-radius: 15px;
+}
+.dg2{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+    
+}
+.dg3{
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
+.dg4{
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+.dg5{
+    display: none;
+}
+.dg6{
+    width: 350px;
 
+}
+.dg7{
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 13px;
+}
+.dg9{
+    margin-left: -90px;
+}
+.dg8{
+    display: flex;
+    gap: 30px;
+}
 @media (max-width:500px) {
 
     .dv3{
         display: none;
+    }
+    .dg4{
+        flex-direction: column;
+    }
+    .dg9{
+        width: 95%;
+        margin: auto;
+    }
+    .dg5{
+        display: inline;
+        width: 95%;
+        margin: auto;
+    }
+    .dg8{
+        flex-direction: column;
+    }
+    .dg2{
+        flex-direction: column;
+        row-gap: 20px;
+    }
+    .dg3{
+        width: 90%;
+        margin: auto;
+        font-size: 25px;
+    }
+    .dg1{
+        width: 90%;
     }
     .df8{
     text-align: center;
