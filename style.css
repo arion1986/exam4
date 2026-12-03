@@ -184,9 +184,9 @@
     display: flex;
     align-items: center;
     width: 300px;
-    gap: 10px;
+    gap: 20px;
     background-color: white;
-    padding: 10px;
+    padding: 15px;
     border-radius: 15px;
 }
 .ds6{
@@ -245,6 +245,9 @@
     margin: auto;
     text-align: center;
 }
+.dl10{
+    font-size: 40px;
+}
 .de10{
     padding: 20px 90px;
     border: none;
@@ -276,9 +279,9 @@
     width: 520px;
 }
 .dl4{
-    width: 525px; 
+    width: 500px; 
     border: 2px solid rgb(240,240,240);
-    padding: 40px 20px;
+    padding: 40px 30px;
     border-radius: 15px;
 }
 .dl5{
@@ -342,6 +345,9 @@
     .de8{
         flex-direction: column;
         row-gap: 20px;
+    }
+    .dl7{
+        margin-bottom: 20px;
     }
     .dl2{
         display: none;
