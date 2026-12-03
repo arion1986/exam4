@@ -301,6 +301,12 @@
     background-color: #EF584E;
     color: white;
 }
+.last{
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
 @media (max-width:500px) {
 
     .dv3{
